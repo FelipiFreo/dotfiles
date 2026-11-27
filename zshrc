@@ -4,7 +4,7 @@ ZSH=$HOME/.oh-my-zsh
 ZSH_THEME="robbyrussell"
 
 # Useful oh-my-zsh plugins for Le Wagon bootcamps
-plugins=(git gitfast last-working-dir common-aliases zsh-syntax-highlighting history-substring-search)
+plugins=(git gitfast last-working-dir common-aliases zsh-syntax-highlighting history-substring-search ssh-agent)
 
 # (macOS-only) Prevent Homebrew from reporting - https://github.com/Homebrew/brew/blob/master/docs/Analytics.md
 export HOMEBREW_NO_ANALYTICS=1
@@ -70,3 +70,8 @@ export EDITOR=code
 
 # Set ipdb as the default Python debugger
 export PYTHONBREAKPOINT=ipdb.set_trace
+grep -qi microsoft /proc/version && sudo /etc/init.d/postgresql start # só no WSL; no Linux nativo o PostgreSQL liga sozinho
+export PATH="$HOME/.local/bin:$PATH"
+alias francinette="~/francinette/tester.sh"
+alias paco="~/francinette/tester.sh"
+alias norminette="~/francinette/venv/bin/norminette"

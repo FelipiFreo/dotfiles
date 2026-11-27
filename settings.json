@@ -1,13 +1,23 @@
 {
+    "[c]": {
+        "editor.insertSpaces": false,
+        "editor.tabSize": 4,
+        "editor.detectIndentation": false
+    },
     "[python]": {
         "editor.bracketPairColorization.enabled": false,
         "editor.guides.bracketPairs": false,
         "editor.tabSize": 4
     },
+    "[erb]": {
+        "editor.formatOnSave": false
+    },
+    "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?",
     "editor.bracketPairColorization.enabled": true,
     "editor.detectIndentation": false,
     "editor.fontSize": 14,
     "editor.guides.bracketPairs": true,
+    "editor.inlineSuggest.enabled": false,
     "editor.minimap.enabled": false,
     "editor.multiCursorModifier": "ctrlCmd",
     "editor.renderControlCharacters": true,
@@ -18,11 +28,12 @@
     "editor.showFoldingControls": "always",
     "editor.snippetSuggestions": "top",
     "editor.tabSize": 2,
+    "editor.insertSpaces": true,
     "emmet.includeLanguages": {
         "erb": "html"
     },
     "emmet.showSuggestionsAsSnippets": true,
-    "emmet.triggerExpansionOnTab": true,
+    "emmet.triggerExpansionOnTab": false,
     "explorer.confirmDelete": false,
     "files.exclude": {
         "__pycache__": true,
@@ -69,6 +80,9 @@
     "python.terminal.activateEnvironment": false,
     "ruby.lint": {
         "rubocop": true
+    },
+    "rubyLsp.rubyVersionManager": {
+        "identifier": "rbenv"
     },
     "search.exclude": {
       // Inherits all glob patterns from the `files.exclude` setting.
